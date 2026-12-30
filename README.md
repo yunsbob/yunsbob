@@ -15,7 +15,7 @@
 
 | 기관 | 기간 | 담당 |
 | --- | --- | --- |
-| NDS (엔디에스) | 2026.12.01 ~ 재직 중 | Palantir Foundry 기반 웹 애플리케이션 개발<br>Pipeline Builder 기반 데이터 통합 및 ETL 파이프라인 구축<br>Ontology 기반 데이터 모델링 및 비즈니스 로직 구현<br>React 프론트엔드 개발 |
+| NDS (엔디에스) | 2026.12.01 ~ 재직 중 | Palantir Foundry 기반 웹 애플리케이션 개발<br>Pipeline Builder 기반 데이터 통합 및 ETL 파이프라인 구축<br>Ontology 기반 데이터 모델링 및 오브젝트 간 관계 설계<br>Foundry Functions 기반 백엔드 비즈니스 로직 TypeScript, Python 개발<br>React 프론트엔드 개발 |
 | 빅베넷 | 2024.06.17 ~ 2026.07.31 | Spring, NestJS, React 풀스택 개발<br>AWS 기반 Kubernetes 클라우드 인프라 및 온프레미스 인프라 구축·운영<br>모놀리식 및 MSA 환경의 컨테이너 구축·운영 |
 | SSAFY (삼성 청년 SW 아카데미) | 2023.01.04 ~ 2023.12.29 | Spring, Node.js 백엔드 개발 |
 
